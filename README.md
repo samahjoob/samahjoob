@@ -1,4 +1,4 @@
-# Seyyed Ahmadreza Mahjoob
+# Ahmadreza Mahjoob
 
 **WordPress Developer · Open Source Contributor · Founder of SAM Web Design Agency**
 
